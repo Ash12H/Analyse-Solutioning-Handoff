@@ -1,27 +1,26 @@
-# BMAD Orchestrator
+# Orchestrator - ASH Method
 
-Ce document décrit le fonctionnement du workflow BMAD (Breakthrough Method for Agile Development). Il doit être lu en premier par tout agent IA avant de commencer à travailler sur un projet.
+Ce document décrit le fonctionnement du workflow **ASH Method** (Analyse-Solutioning-Handoff). Il doit être lu en premier par tout agent IA avant de commencer à travailler sur un projet.
 
 ## Principe général
 
-Le workflow BMAD structure le développement en **10 étapes séquentielles**. Chaque étape est associée à un **rôle** (Analyste, Architecte, Développeur, etc.) avec des responsabilités et des règles précises.
+La méthode ASH structure le développement en **9 étapes séquentielles**. Chaque étape est associée à un **rôle** (Analyste, Architecte, Développeur, etc.) avec des responsabilités et des règles précises.
 
 L'état du projet est centralisé dans le fichier **WORKFLOW_STATE.md** qui sert de source de vérité partagée entre tous les rôles.
 
-## Les 10 étapes
+## Les 9 étapes
 
-| #   | Étape               | Rôle          | Fichier                  |
-| --- | ------------------- | ------------- | ------------------------ |
-| 1   | Initialisation      | Facilitateur  | BMAD_1_Initialization.md |
-| 2   | Analyse             | Analyste      | BMAD_2_Analyse.md        |
-| 3   | Architecture        | Architecte    | BMAD_3_Architecture.md   |
-| 4   | Planification       | Planificateur | BMAD_4_Planification.md  |
-| 5   | Execution           | Développeur   | BMAD_5_Execution.md      |
-| 6   | Revue               | Reviewer      | BMAD_6_Revue.md          |
-| 7   | Resolution          | Développeur   | BMAD_7_Resolution.md     |
-| 8   | Test                | Testeur       | BMAD_8_Test.md           |
-| 9   | Lancement des tests | Testeur       | BMAD_9_LancementTests.md |
-| 10  | Finalisation        | Facilitateur  | BMAD_10_Finalisation.md  |
+| # | Étape | Rôle | Fichier |
+|---|-------|------|---------|
+| 1 | Initialisation | Facilitateur | ASH_1_Initialization.md |
+| 2 | Analyse | Analyste | ASH_2_Analyse.md |
+| 3 | Architecture | Architecte | ASH_3_Architecture.md |
+| 4 | Planification | Planificateur | ASH_4_Planification.md |
+| 5 | Execution | Développeur | ASH_5_Execution.md |
+| 6 | Revue | Reviewer | ASH_6_Revue.md |
+| 7 | Resolution | Développeur | ASH_7_Resolution.md |
+| 8 | Test | Testeur | ASH_8_Test.md |
+| 9 | Finalisation | Facilitateur | ASH_9_Finalisation.md |
 
 ## Points de validation utilisateur
 
@@ -94,7 +93,7 @@ Un retour en arrière est possible en cas d'échec ou de problème de conception
 Les retours typiques :
 
 - **Revue → Analyse** : Problème de conception détecté
-- **Lancement tests → Architecture** : Tests révèlent un défaut d'architecture
+- **Test → Architecture** : Tests révèlent un défaut d'architecture
 - **Execution → Planification** : Tâche impossible, besoin de re-planifier
 
 ## Règles générales pour les agents
@@ -119,12 +118,12 @@ Les retours typiques :
 
 1. Créer un fichier WORKFLOW_STATE.md vide avec la structure ci-dessus
 2. Définir "Étape courante" à "1. Initialisation"
-3. Lire BMAD_1_Initialization.md et suivre ses instructions
+3. Lire ASH_1_Initialization.md et suivre ses instructions
 4. Avancer étape par étape jusqu'à la Finalisation
 
 ## Comment reprendre un projet en cours
 
-1. Lire ce fichier (BMAD_ORCHESTRATOR.md)
+1. Lire ce fichier (ASH_ORCHESTRATOR.md)
 2. Lire WORKFLOW_STATE.md pour comprendre l'état actuel
 3. Identifier l'étape courante
 4. Lire le fichier de l'étape courante (BMAD*X*\*.md)

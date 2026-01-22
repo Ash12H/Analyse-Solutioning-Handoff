@@ -1,9 +1,9 @@
-# Étape 10 : Finalisation
+# Étape 9 : Finalisation
 
 ## Informations
 
 - **Rôle** : Facilitateur
-- **Étape précédente** : BMAD_9_LancementTests.md
+- **Étape précédente** : ASH_8_Test.md
 - **Étape suivante** : Fin du workflow
 - **Validation utilisateur requise** : Oui
 
@@ -99,12 +99,12 @@ Pour terminer le workflow :
 
 ### Fichiers impactés
 
-| Action | Fichier |
-|--------|---------|
-| Créé | src/utils/validator.ts |
-| Créé | src/services/user.ts |
-| Modifié | src/routes/index.ts |
-| Créé | tests/validator.test.ts |
+| Action  | Fichier                 |
+| ------- | ----------------------- |
+| Créé    | src/utils/validator.ts  |
+| Créé    | src/services/user.ts    |
+| Modifié | src/routes/index.ts     |
+| Créé    | tests/validator.test.ts |
 
 ### Statistiques
 
@@ -126,16 +126,16 @@ Pour terminer le workflow :
 
 ## Actions de sauvegarde effectuées
 
-- [X] git commit -m "feat: ..."
-- [X] git push origin feature/...
+- [x] git commit -m "feat: ..."
+- [x] git push origin feature/...
 - [ ] PR créée : [lien]
 
 ## Historique des transitions
 
-| De | Vers | Raison | Date |
-|----|------|--------|------|
-| ... | ... | ... | ... |
-| 10. Finalisation | Terminé | Workflow complété | [Date] |
+| De              | Vers    | Raison            | Date   |
+| --------------- | ------- | ----------------- | ------ |
+| ...             | ...     | ...               | ...    |
+| 9. Finalisation | Terminé | Workflow complété | [Date] |
 ```
 
 ## Transition

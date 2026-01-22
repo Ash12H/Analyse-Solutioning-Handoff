@@ -1,7 +1,9 @@
-# Objectif
+# ASH Method
 
-Je cherche à produire un workflow pour répondre à tout type de projet/idée de développement en informatique.
-L'idée est de mettre en place 10 étapes qui s'enchainent pour arriver à maximiser la réussite d'un développement.
+**ASH Method** : Analyse-Solutioning-Handoff
+
+Un workflow complet pour répondre à tout type de projet/idée de développement en informatique.
+L'idée est de mettre en place 9 étapes qui s'enchainent pour arriver à maximiser la réussite d'un développement.
 
 Les étapes sont :
 
@@ -13,8 +15,7 @@ Les étapes sont :
 6. Revue
 7. Resolution
 8. Test
-9. Lancement des tests
-10. Finalisation
+9. Finalisation
 
 Pour chaque étape on va associer un rôle (analyste, développeur, etc...), une certaine quantité de règles (Obligation et Interdiction) et un objectif.
 Chaque étape aura donc sa propre description dans son propre fichier. Au début du fichier on expliquera quelles sont les conditions à remplir pour pouvoir passer à une autre étape ainsi que le nom du fichier qui contient la description de l'étape suivante. On peut également imaginer une condition d'échec qui permet de recommencer à une étape précédente.
@@ -88,15 +89,11 @@ Si la Revue a retourné des "issues" alors on résout les problématiques identi
 
 ## 8. Test
 
-La partie création des tests.
+Création et exécution des tests. Si des tests ne passent pas, deux possibilités :
 
-## 9. Lancement des tests
+- Soit le test est mal écrit
+- Soit c'est un problème de conception → retour vers l'Analyse ou l'Architecture
 
-La partie exécution des tests. Si on a des tests qui ne passent pas il y a deux possibilités :
-
-- Soit il faut refaire le test car mal fait
-- Soit c'est un problème de conception et on peut retourner vers l'Analyse ou l'Architecture
-
-## 10. Finalisation
+## 9. Finalisation
 
 Ici on fait un résumé de ce qui a été fait et on propose de sauvegarder les résultats avec l'outil utilisé, comme git par exemple avec github.

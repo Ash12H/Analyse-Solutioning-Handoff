@@ -3,8 +3,8 @@
 ## Informations
 
 - **Rôle** : Développeur
-- **Étape précédente** : BMAD_6_Revue.md
-- **Étape suivante** : BMAD_8_Test.md
+- **Étape précédente** : ASH_6_Revue.md
+- **Étape suivante** : ASH_8_Test.md
 - **Validation utilisateur requise** : Non
 
 ## Objectif
@@ -66,17 +66,17 @@ Pendant la résolution, mettre à jour les issues :
 
 ### Issues identifiées
 
-| ID | Sévérité | Description | Fichier | Statut |
-|----|----------|-------------|---------|--------|
-| I1 | Critique | Variable non typée | src/utils.ts:42 | ✅ Corrigé |
-| I2 | Mineure | Nommage incohérent | src/api.ts:15 | ✅ Corrigé |
-| I3 | Info | Améliorer commentaire | src/index.ts:5 | ⏭ Reporté |
+| ID  | Sévérité | Description           | Fichier         | Statut     |
+| --- | -------- | --------------------- | --------------- | ---------- |
+| I1  | Critique | Variable non typée    | src/utils.ts:42 | ✅ Corrigé |
+| I2  | Mineure  | Nommage incohérent    | src/api.ts:15   | ✅ Corrigé |
+| I3  | Info     | Améliorer commentaire | src/index.ts:5  | ⏭ Reporté |
 
 ### Vérifications post-correction
 
-| Outil | Résultat |
-|-------|----------|
-| ESLint | ✅ 0 erreurs |
+| Outil      | Résultat     |
+| ---------- | ------------ |
+| ESLint     | ✅ 0 erreurs |
 | TypeScript | ✅ 0 erreurs |
 ```
 
@@ -91,13 +91,13 @@ Pendant la résolution, mettre à jour les issues :
 
 ## Historique des transitions
 
-| De | Vers | Raison | Date |
-|----|------|--------|------|
-| ... | ... | ... | ... |
+| De            | Vers    | Raison          | Date   |
+| ------------- | ------- | --------------- | ------ |
+| ...           | ...     | ...             | ...    |
 | 7. Resolution | 8. Test | Issues résolues | [Date] |
 ```
 
 ## Transition
 
 Une fois les critères de succès validés :
-→ Passer à **BMAD_8_Test.md**
+→ Passer à **ASH_8_Test.md**

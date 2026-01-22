@@ -3,8 +3,8 @@
 ## Informations
 
 - **Rôle** : Reviewer
-- **Étape précédente** : BMAD_5_Execution.md
-- **Étape suivante** : BMAD_7_Resolution.md (si issues) ou BMAD_8_Test.md (si OK)
+- **Étape précédente** : ASH_5_Execution.md
+- **Étape suivante** : ASH_7_Resolution.md (si issues) ou ASH_8_Test.md (si OK)
 - **Validation utilisateur requise** : Non
 
 ## Objectif
@@ -142,6 +142,6 @@ Mettre à jour les informations générales :
 ## Transition
 
 Selon le résultat de la revue :
-- **Issues à corriger** → Passer à **BMAD_7_Resolution.md**
-- **Aucune issue** → Passer directement à **BMAD_8_Test.md**
-- **Problème de conception** → Retourner à **BMAD_2_Analyse.md** ou **BMAD_3_Architecture.md**
+- **Issues à corriger** → Passer à **ASH_7_Resolution.md**
+- **Aucune issue** → Passer directement à **ASH_8_Test.md**
+- **Problème de conception** → Retourner à **ASH_2_Analyse.md** ou **ASH_3_Architecture.md**

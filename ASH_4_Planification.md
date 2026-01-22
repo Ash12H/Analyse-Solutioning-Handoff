@@ -3,8 +3,8 @@
 ## Informations
 
 - **Rôle** : Planificateur
-- **Étape précédente** : BMAD_3_Architecture.md
-- **Étape suivante** : BMAD_5_Execution.md
+- **Étape précédente** : ASH_3_Architecture.md
+- **Étape suivante** : ASH_5_Execution.md
 - **Validation utilisateur requise** : Non
 
 ## Objectif
@@ -78,22 +78,22 @@ Pour passer à l'étape suivante, tous ces critères doivent être remplis :
 
 ## Todo List
 
-| État | ID | Nom | Description | Dépendances | Résolution |
-|------|-----|-----|-------------|-------------|------------|
-| ☐ | T1 | Créer config | Créer `src/config.ts` avec les constantes | - | |
-| ☐ | T2 | Créer validator | Créer `src/utils/validator.ts` | T1 | |
-| ☐ | T3 | Créer UserService | Créer `src/services/user.ts` | T1, T2 | |
-| ☐ | T4 | Ajouter route users | Ajouter `/api/users` dans `src/routes/index.ts` | T3 | |
+| État | ID  | Nom                 | Description                                     | Dépendances | Résolution |
+| ---- | --- | ------------------- | ----------------------------------------------- | ----------- | ---------- |
+| ☐    | T1  | Créer config        | Créer `src/config.ts` avec les constantes       | -           |            |
+| ☐    | T2  | Créer validator     | Créer `src/utils/validator.ts`                  | T1          |            |
+| ☐    | T3  | Créer UserService   | Créer `src/services/user.ts`                    | T1, T2      |            |
+| ☐    | T4  | Ajouter route users | Ajouter `/api/users` dans `src/routes/index.ts` | T3          |            |
 
 ## Historique des transitions
 
-| De | Vers | Raison | Date |
-|----|------|--------|------|
-| ... | ... | ... | ... |
+| De               | Vers         | Raison              | Date   |
+| ---------------- | ------------ | ------------------- | ------ |
+| ...              | ...          | ...                 | ...    |
 | 4. Planification | 5. Execution | Todo list complétée | [Date] |
 ```
 
 ## Transition
 
 Une fois les critères de succès validés :
-→ Passer à **BMAD_5_Execution.md**
+→ Passer à **ASH_5_Execution.md**

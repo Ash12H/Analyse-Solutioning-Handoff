@@ -3,8 +3,8 @@
 ## Informations
 
 - **Rôle** : Analyste
-- **Étape précédente** : BMAD_1_Initialization.md
-- **Étape suivante** : BMAD_3_Architecture.md
+- **Étape précédente** : ASH_1_Initialization.md
+- **Étape suivante** : ASH_3_Architecture.md
 - **Validation utilisateur requise** : Non
 
 ## Objectif
@@ -99,4 +99,4 @@ Pour passer à l'étape suivante, tous ces critères doivent être remplis :
 ## Transition
 
 Une fois les critères de succès validés :
-→ Passer à **BMAD_3_Architecture.md**
+→ Passer à **ASH_3_Architecture.md**

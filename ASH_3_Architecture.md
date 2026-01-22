@@ -3,8 +3,8 @@
 ## Informations
 
 - **Rôle** : Architecte
-- **Étape précédente** : BMAD_2_Analyse.md
-- **Étape suivante** : BMAD_4_Planification.md
+- **Étape précédente** : ASH_2_Analyse.md
+- **Étape suivante** : ASH_4_Planification.md
 - **Validation utilisateur requise** : Oui
 
 ## Objectif
@@ -142,4 +142,4 @@ src/
 ## Transition
 
 Une fois les critères de succès validés et l'utilisateur d'accord :
-→ Passer à **BMAD_4_Planification.md**
+→ Passer à **ASH_4_Planification.md**

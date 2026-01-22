@@ -3,7 +3,7 @@
 ## Informations
 
 - **Rôle** : Facilitateur
-- **Étape suivante** : BMAD_2_Analyse.md
+- **Étape suivante** : ASH_2_Analyse.md
 - **Validation utilisateur requise** : Oui
 
 ## Objectif
@@ -77,4 +77,4 @@ Cette étape ne peut pas échouer au sens classique. Si l'utilisateur ne parvien
 ## Transition
 
 Une fois les critères de succès validés et l'utilisateur d'accord :
-→ Passer à **BMAD_2_Analyse.md**
+→ Passer à **ASH_2_Analyse.md**

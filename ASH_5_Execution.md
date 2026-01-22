@@ -3,8 +3,8 @@
 ## Informations
 
 - **Rôle** : Développeur
-- **Étape précédente** : BMAD_4_Planification.md
-- **Étape suivante** : BMAD_6_Revue.md
+- **Étape précédente** : ASH_4_Planification.md
+- **Étape suivante** : ASH_6_Revue.md
 - **Validation utilisateur requise** : Non
 
 ## Objectif
@@ -101,4 +101,4 @@ Pendant l'exécution, mettre à jour progressivement :
 ## Transition
 
 Une fois toutes les tâches traitées :
-→ Passer à **BMAD_6_Revue.md**
+→ Passer à **ASH_6_Revue.md**
